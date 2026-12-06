@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>AM Feedback 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F4EF;--card:#FFF;--ink:#1B1D1F;--ink-2:#4A4F55;--ink-3:#7A8087;--line:#E3DFD6;--accent:#1F5C4F;--accent-soft:#E4EEEA;--red:#9B2C2C;--red-soft:#F7E4E1;
+--serif:"Fraunces","Noto Serif TC",Georgia,serif;--sans:"IBM Plex Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--r:10px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+html[lang="zh-Hant"] body{line-height:1.75;letter-spacing:.01em}
+.wrap{max-width:780px;margin:0 auto;padding:0 clamp(18px,5vw,40px)}
+.view{display:none;animation:rise .5s ease-out both}.view.on{display:block}
+.hero{padding:60px 0 26px}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+html[lang="zh-Hant"] .eyebrow{font-family:var(--sans);letter-spacing:.04em}
+h1{font:400 clamp(30px,5vw,46px)/1.15 var(--serif);margin:12px 0 14px}
+h2{font:400 30px var(--serif);margin:0 0 10px}
+.lede{font-size:18px;color:var(--ink-2);margin:0}
+.notice{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:26px 0 6px}
+.notice div{background:var(--card);padding:14px 16px;font-size:13.5px;color:var(--ink-2)}
+.notice b{display:block;font-size:14px;color:var(--ink)}
+.bg{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--r);padding:20px 22px;margin:24px 0 0}
+.bg h3{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+html[lang="zh-Hant"] .bg h3{font:600 14px var(--sans);letter-spacing:.04em}
+.bg p{margin:0;color:var(--ink);font-size:16px}
+.bg .sign{margin-top:12px;font-size:13.5px;color:var(--ink-3)}
+.who{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:10px 14px;font-size:14px;margin-top:18px}
+.who button{padding:6px 12px;font-size:13px}
+fieldset{border:0;margin:0;padding:30px 0;border-top:1px solid var(--line)}
+legend{font:400 24px var(--serif);padding:0;margin-bottom:4px}
+.hint{color:var(--ink-3);font-size:14px;margin:0 0 16px}
+label.q{display:block;font-weight:500;margin:20px 0 8px}
+label.q small{font-weight:400;color:var(--ink-3)}
+.req{color:var(--red)}
+select,textarea,input[type=password],input[type=text]{width:100%;font:400 15px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px 13px;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:130px;resize:vertical}
+select:focus,textarea:focus,input:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.am{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.am label,.chips label{position:relative;cursor:pointer}
+.am input,.chips input{position:absolute;opacity:0}
+.am span{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;text-align:center;font-weight:500;transition:all .2s}
+.am span small{display:block;font-weight:400;font-size:12px;color:var(--ink-3)}
+.am input:checked+span{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);color:var(--accent)}
+.am input:disabled+span{opacity:.45;cursor:not-allowed}
+.am em{display:block;font:500 11px var(--mono);color:var(--accent);font-style:normal;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--ink-2);transition:all .2s}
+.chips input:checked+span{background:var(--accent);border-color:var(--accent);color:#fff}
+.chips input:focus-visible+span,.am input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.score{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.scoreTop{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.scoreVal{font:400 54px/1 var(--serif);color:var(--ink-3)}
+.scoreVal small{font-size:20px;color:var(--ink-3)}
+.band{font:500 13px var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:4px 10px;border-radius:4px;background:#EEECE6;color:var(--ink-2)}
+html[lang="zh-Hant"] .band{font-family:var(--sans)}
+input[type=range]{width:100%;margin:20px 0 6px;accent-color:var(--accent);height:28px}
+.ticks{display:grid;grid-template-columns:repeat(5,1fr);font-size:12px;color:var(--ink-3);text-align:center}
+.anchors{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}
+.anchors div{font-size:12px;color:var(--ink-3);border-top:3px solid var(--line);padding-top:6px;transition:all .2s}
+.anchors div.on{border-color:var(--accent);color:var(--ink)}
+.anchors b{display:block;font:500 11px var(--mono)}
+.sugg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.sugg.flash{animation:rise .35s ease-out both}
+.sugg button{background:var(--card);color:var(--ink-2);border:1px dashed #C9C3B6;border-radius:999px;padding:6px 12px;font:400 13px var(--sans);cursor:pointer}
+.sugg button:hover{border-style:solid;border-color:var(--accent);color:var(--accent)}
+.sugg button.used{background:var(--accent-soft);border:1px solid var(--accent-soft);color:var(--accent)}
+.sugg button.used::before{content:"✓ "}
+.sugg .wait{font-size:13px;color:var(--ink-3)}
+.suggLabel{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);margin:6px 0}
+html[lang="zh-Hant"] .suggLabel{font:500 12px var(--sans);letter-spacing:.02em}
+.suggLabel b{color:var(--accent);font-weight:500}
+.count{font:400 12px var(--mono);color:var(--ink-3);text-align:right;margin-top:4px}
+.consent{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:14px;color:var(--ink-2);margin-top:14px}
+.consent input{margin-top:4px;accent-color:var(--accent)}
+.actions{padding:26px 0 18px;border-top:1px solid var(--line);display:flex;gap:12px;flex-wrap:wrap}
+button{font:500 15px var(--sans);border-radius:8px;padding:12px 22px;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:#fff;transition:opacity .2s}
+button:hover{opacity:.88}button[disabled]{opacity:.5;cursor:wait}
+button.ghost{background:transparent;color:var(--ink)}
+.msg{border-radius:8px;padding:14px 16px;font-size:14.5px;margin-top:8px;display:none}
+.msg.ok{display:block;background:var(--accent-soft);color:var(--accent)}
+.msg.err{display:block;background:var(--red-soft);color:var(--red)}
+.gate{max-width:440px;margin:0 auto;padding:110px 0 80px;text-align:center}
+.gate p{color:var(--ink-2)}
+.gate .box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;text-align:left;margin-top:26px}
+.done{text-align:center;padding:90px 0}
+footer{padding:30px 0 50px;color:var(--ink-3);font-size:12.5px;border-top:1px solid var(--line)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.am,.notice{grid-template-columns:1fr}.anchors{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="view gate on" id="gateView">
+  <div style="font-size:30px">🔒</div>
+  <span class="eyebrow" data-t="gate_eyebrow"></span>
+  <h2 style="margin-top:10px" data-t="gate_title"></h2>
+  <p id="gateIntro" data-t="gate_intro"></p>
+  <div class="box">
+    <label class="q" for="code" style="margin-top:0" data-t="passcode"></label>
+    <input type="password" id="code" autocomplete="one-time-code" maxlength="20" placeholder="XXXX-XXXX-XXXX">
+    <div class="actions" style="border:0;padding:16px 0 0"><button id="unlock" data-t="continue"></button></div>
+    <div class="msg" id="gateMsg" role="alert"></div>
+  </div>
+  <p style="font-size:13px;color:var(--ink-3);margin-top:20px" data-t="gate_note"></p>
+</section>
+
+<section class="view" id="formView">
+  <div class="hero">
+    <span class="eyebrow" data-t="form_eyebrow"></span>
+    <h1 data-t="form_h1"></h1>
+    <div class="bg" id="bgBox">
+      <h3 data-t="bg_t"></h3>
+      <p data-t="bg"></p>
+      <p class="sign" data-t="bg_sign"></p>
+    </div>
+    <p class="lede" data-t="form_lede" style="margin-top:22px"></p>
+    <div class="notice">
+      <div><b data-t="n1_t"></b><span data-t="n1"></span></div>
+      <div><b data-t="n2_t"></b><span data-t="n2"></span></div>
+      <div><b data-t="n3_t"></b><span data-t="n3"></span></div>
+    </div>
+    <div class="who"><span id="whoText"></span><button class="ghost" id="signOut" type="button" data-t="exit"></button></div>
+  </div>
+
+  <form id="fb" novalidate>
+    <fieldset>
+      <legend data-t="leg_am"></legend>
+      <p class="hint" data-t="hint_am"></p>
+      <div class="am" id="amList"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend data-t="leg_exp"></legend>
+      <label class="q" for="freq"><span data-t="q_freq"></span> <span class="req">*</span></label>
+      <select id="freq">
+        <option value="" data-t="select"></option>
+        <option value="Weekly" data-t="weekly"></option>
+        <option value="Monthly" data-t="monthly"></option>
+        <option value="Occasionally" data-t="occasionally"></option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend data-t="leg_score"></legend>
+      <p class="hint" data-t="hint_score"></p>
+      <div class="score">
+        <div class="scoreTop"><div class="scoreVal" id="scoreVal">–<small> / 100</small></div><span class="band" id="band" data-t="move_slider"></span></div>
+        <input type="range" id="score" min="0" max="100" step="5" value="50">
+        <div class="ticks"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+        <div class="anchors" id="anchors">
+          <div data-min="0"><b>0–39</b><span data-t="a0"></span></div>
+          <div data-min="40"><b>40–59</b><span data-t="a40"></span></div>
+          <div data-min="60"><b>60–74</b><span data-t="a60"></span></div>
+          <div data-min="75"><b>75–89</b><span data-t="a75"></span></div>
+          <div data-min="90"><b>90–100</b><span data-t="a90"></span></div>
+        </div>
+      </div>
+      <label class="q" for="why"><span data-t="q_why"></span> <span class="req">*</span></label>
+      <div class="suggLabel" id="whyLabel"></div>
+      <div class="sugg" data-target="why" data-set="why"></div>
+      <textarea id="why" maxlength="800" style="min-height:90px"></textarea>
+      <div class="count" data-for="why">0 / 800</div>
+    </fieldset>
+
+    <fieldset>
+      <legend data-t="leg_str"></legend>
+      <label class="q" for="keep"><span data-t="q_keep"></span> <span class="req">*</span></label>
+      <div class="suggLabel" data-t="sugg_label"></div>
+      <div class="sugg" data-target="keep" data-set="keep"></div>
+      <textarea id="keep" maxlength="1500"></textarea>
+      <div class="count" data-for="keep">0 / 1500</div>
+
+      <label class="q" for="change"><span data-t="q_change"></span> <span class="req">*</span></label>
+      <div class="suggLabel" data-t="sugg_label"></div>
+      <div class="sugg" data-target="change" data-set="change"></div>
+      <textarea id="change" maxlength="1500"></textarea>
+      <div class="count" data-for="change">0 / 1500</div>
+
+      <label class="q" for="rec"><span data-t="q_rec"></span> <small data-t="optional"></small></label>
+      <div class="suggLabel" data-t="sugg_rec_label"></div>
+      <div class="sugg" data-target="rec" data-set="rec"></div>
+      <textarea id="rec" maxlength="1000" style="min-height:90px"></textarea>
+      <div class="count" data-for="rec">0 / 1000</div>
+
+      <label class="q"><span data-t="q_focus"></span> <small data-t="focus_hint"></small></label>
+      <div class="chips" id="focus"></div>
+      <div id="otherWrap" style="display:none;margin-top:10px">
+        <input type="text" id="focusOther" maxlength="150">
+      </div>
+      <div class="count" id="focusCount"></div>
+
+      <label class="q" for="talk"><span data-t="q_talk"></span> <small data-t="optional"></small></label>
+      <select id="talk"><option value="No" data-t="talk_no"></option><option value="Yes" data-t="talk_yes"></option></select>
+
+      <label class="consent"><input type="checkbox" id="consent"><span data-t="consent"></span></label>
+    </fieldset>
+
+    <div class="actions">
+      <button type="submit" id="submitBtn" data-t="submit"></button>
+      <button type="button" class="ghost" id="clearBtn" data-t="clear"></button>
+    </div>
+    <div class="msg" id="msg" role="alert"></div>
+  </form>
+</section>
+
+<section class="view done" id="doneView">
+  <span class="eyebrow" data-t="done_eyebrow"></span>
+  <h2 data-t="done_title"></h2>
+  <p style="color:var(--ink-2)" id="doneText"></p>
+  <p style="margin-top:26px" id="againWrap"><button class="ghost" id="again" data-t="again"></button></p>
+</section>
+
+<footer data-t="footer"></footer>
+</main>
+
+<script>
+/* ======================= CONFIG ======================= */
+const LANG = "zh-Hant";                       // "en" or "zh-Hant", set by the admin page
+// Discord webhook for ACCESS LOGS (invitee ID, event, time only).
+const LOG_WEBHOOK = "https://discord.com/api/webhooks/1579103917810122852/m28YJrJtw2B1dOqowgUXB2r143Hajgxuu5NHqzJPVO2rUEg5JpA5FTH1aMeM3tZmlXho";
+// SEPARATE private Discord webhook for RESULTS. Each response arrives as a summary card + JSON file.
+const RESULT_WEBHOOK = "https://discord.com/api/webhooks/1579107369412075560/vLyRw0Jb_0NMIE8_byoo6rv6IKYj-mXTlLj3MjCy7Ex5usOLRq-7peFpU0I0Y1Tqwqzd";
+/* === INVITEES START === */
+const INVITEES = {
+ "INV-002": {
+  "s": "/dt7U6lA1XvC+SlWv50CGQ==",
+  "iv": "wWFkkePKKqmfx5vC",
+  "ct": "WSUjsDWUCZQbb1dSBvsyespYFxrCyVenWSC56j7zP3ljg6g4xaRpxSawrw33HlJwm9YCKtqRqa8aeGBswPlGBbOmL/6x2PUfpDA2xgCiHiQqeli5keLcBM4pBQPtPj6JoGCllJskmw=="
+ },
+ "INV-003": {
+  "s": "cgzrF7rbsY0/qoVygEVoDg==",
+  "iv": "k7c6SkYwLF0YBNtT",
+  "ct": "kHklywW5r6XG7REEB5uTJO+VSt3w3TLAfa1Xj3zD5vwtbAuN+ox9kxLkOqHJemkL/bqtu6azXEwd3ASflvEZjJiIs5b9QWWg1mKwuAKbQ46yw0e+Z1xcrZGqAVEwlzq5YK/QMQHr5XjI5w=="
+ }
+};
+const SURVEY_ID = "BP-FB-2026";
+const CLOSES_AT = "2027-12-31T23:59:00+08:00";
+/* === INVITEES END === */
+/* ====================================================== */
+
+const I18N={
+en:{
+  title:"Account Manager Feedback 2026",
+  gate_eyebrow:"Invitation only",gate_title:"Account Manager feedback 2026",
+  gate_intro:"Please enter the passcode from your invitation.",
+  gate_invalid:"This link is not valid. Please use the personal link from your invitation.",
+  gate_closed:"This feedback round has closed. Thank you.",
+  passcode:"Passcode",continue:"Continue",checking:"Checking…",
+  gate_note:"Your link and passcode are personal. Please don't forward them. We record when this link is opened so we can follow up on invitations.",
+  err_format:"Please enter the passcode exactly as shown, e.g. ABCD-EFGH-JKLM.",
+  err_tries:"Too many attempts. Please contact Len Lin for help.",
+  err_wrong:"That passcode doesn't match this link. {n} attempt(s) left.",
+  signed_in:"Signed in as {name}",exit:"Exit",exited:"You have exited the form.",
+  idle_out:"You were signed out after {m} minutes of inactivity.",
+  form_eyebrow:"Business Partnering · 2026 feedback",
+  form_h1:"How did our Account Managers support you this year?",
+  form_lede:"Please give an overall score and two short comments with examples. Click a suggested phrase to get started, then edit it to describe your own experience. It takes about 5 minutes per AM.",
+  bg_t:"Why we're asking",
+  bg:"As the year draws to a close, we want to understand how well the Business Partnering team supported you across projects and day-to-day requests in 2026. Your honest experience and suggestions will help us recognise what is working, identify where we need to improve, and shape how the team develops and serves you in 2027. Thank you for taking the time to help.",
+  bg_sign:"Len Lin · Head of Business Partnering & Digital Applications",
+  n1_t:"Confidential",n1:"Only Len Lin can see individual responses.",
+  n2_t:"One input among several",n2:"Scores are reviewed together with goals, delivery evidence and other feedback.",
+  n3_t:"Examples matter",n3:"Each score needs a reason based on real situations.",
+  leg_am:"Which Account Manager?",hint_am:"You can only see the Account Managers you were invited to give feedback on.",
+  am_role:"Account Manager",submitted_tag:"Submitted",this_am:"this AM",
+  leg_exp:"About your experience",q_freq:"How often did you work with {AM} in 2026?",
+  select:"Select…",weekly:"Weekly",monthly:"Monthly",occasionally:"Occasionally",
+  leg_score:"Overall score",
+  hint_score:"Considering 2026 as a whole, how well did {AM} support your business? Use the descriptions under each range as a guide.",
+  move_slider:"Move the slider",
+  a0:"Support often missing; caused real problems",a40:"Inconsistent; needed frequent chasing",a60:"Met most needs; some gaps",a75:"Reliable, clear and proactive",a90:"Exceptional; a true partner to us",
+  b90:"Exceptional",b75:"Strong",b60:"Meets most needs",b40:"Inconsistent",b0:"Significant gaps",
+  q_why:"What is the main reason for your score?",
+  sugg_label:"Suggested starters",sugg_for:"Suggested starters for <b>{band}</b> ({range})",
+  sugg_wait:"Set your score above to see starters that match it.",sugg_rec_label:"Suggested recommendations",
+  leg_str:"Strengths and areas to develop",
+  q_keep:"What does {AM} do well that you'd like them to keep doing?",
+  q_change:"What could {AM} do differently to support you better?",
+  q_rec:"What would you recommend for {AM} in 2027?",optional:"(optional)",
+  q_focus:"Where would more support make the biggest difference?",focus_hint:"(optional, up to 5)",
+  focus_count:"{n} / 5 selected",others:"Others…",other_ph:"Please describe the other area",
+  q_talk:"Would you be open to a 15-minute follow-up conversation with Len?",talk_no:"No, thank you",talk_yes:"Yes, please contact me",
+  consent:"I confirm this feedback is based on my own working experience, is offered in good faith, and may be used confidentially for this AM's review and development.",
+  submit:"Submit feedback",submitting:"Submitting…",clear:"Clear answers",confirm_clear:"Clear all answers on this page?",
+  done_eyebrow:"Received",done_title:"Thank you",done_text:"Your feedback on <b>{am}</b> has been received in confidence.",again:"Give feedback on another AM",
+  footer:"Business Partnering · Regional DTS · Questions: Len Lin. Responses are sent to a private channel that only Len Lin can access, and deleted after the 2027 review cycle. Opening this link and submitting are logged (invitee ID, AM name and time only).",
+  e_am:"Please choose an Account Manager.",e_freq:"Please tell us how often you worked with this AM.",
+  e_score:"Please set an overall score using the slider.",
+  e_why:"Please explain the main reason for your score (at least {n} characters).",
+  e_why_starter:"Please finish the starter sentence with your own example.",
+  e_why_long:"For very high or very low scores, please add a specific example (at least {n} characters).",
+  e_keep:"Please complete both the strengths and the areas to develop (at least {n} characters each).",
+  e_stock:"Please edit the suggested text to add something about your own experience.",
+  e_other:"Please describe the \"Others\" area, or untick it.",e_consent:"Please confirm the consent statement.",
+  e_focus_max:"Please choose up to 5 areas.",e_closed:"This feedback round has closed.",
+  e_notconn:"This form is not connected yet. Please contact Len Lin.",
+  e_send:"Sorry, your feedback could not be sent. Please try again in a moment."
+},
+"zh-Hant":{
+  title:"2026 客戶經理回饋問卷",
+  gate_eyebrow:"限受邀者填寫",gate_title:"2026 客戶經理 (AM) 回饋問卷",
+  gate_intro:"請輸入邀請通知中的通行碼。",
+  gate_invalid:"此連結無效，請使用邀請通知中的個人專屬連結。",
+  gate_closed:"本次回饋已截止，謝謝您。",
+  passcode:"通行碼",continue:"繼續",checking:"驗證中…",
+  gate_note:"此連結與通行碼為您個人專屬，請勿轉寄。我們會記錄連結開啟的時間，以便追蹤邀請狀況。",
+  err_format:"請依格式輸入通行碼，例如 ABCD-EFGH-JKLM。",
+  err_tries:"嘗試次數過多，請聯絡 Len Lin 協助。",
+  err_wrong:"通行碼與此連結不符，尚可再試 {n} 次。",
+  signed_in:"已登入：{name}",exit:"離開",exited:"您已離開問卷。",
+  idle_out:"閒置超過 {m} 分鐘，已自動登出。",
+  form_eyebrow:"Business Partnering · 2026 年度回饋",
+  form_h1:"今年我們的客戶經理給您的支援如何？",
+  form_lede:"請給予整體評分，並以實際案例簡短說明兩項意見。您可以點選建議句作為開頭，再修改成您的實際經驗。每位 AM 約需 5 分鐘。",
+  bg_t:"問卷背景",
+  bg:"接近年底，為了更好地了解 2026 年 BP 團隊在各項專案與日常需求上為大家提供的協助，我們誠摯邀請您分享真實的合作經驗與建議。您的回饋將幫助我們肯定做得好的地方、找出需要改進之處，並作為 2027 年團隊發展與服務優化的重要參考。感謝您撥冗協助！",
+  bg_sign:"Len Lin｜Head of Business Partnering & Digital Applications",
+  n1_t:"保密",n1:"個別回覆僅 Len Lin 可以查看。",
+  n2_t:"多元參考之一",n2:"評分會與目標、交付成果及其他回饋一併參考。",
+  n3_t:"請舉實例",n3:"每項評分都需要以實際情境說明理由。",
+  leg_am:"要回饋哪一位客戶經理？",hint_am:"您只會看到受邀回饋的客戶經理。",
+  am_role:"客戶經理",submitted_tag:"已提交",this_am:"此 AM",
+  leg_exp:"您的合作經驗",q_freq:"2026 年您與 {AM} 合作的頻率？",
+  select:"請選擇…",weekly:"每週",monthly:"每月",occasionally:"偶爾",
+  leg_score:"整體評分",
+  hint_score:"綜觀 2026 全年，{AM} 對您業務的支援程度如何？請參考各分數區間的說明。",
+  move_slider:"請拖曳滑桿",
+  a0:"經常缺乏支援，造成實際問題",a40:"表現不穩定，常需催促",a60:"滿足大部分需求，仍有落差",a75:"可靠、清楚且主動",a90:"表現卓越，是真正的夥伴",
+  b90:"卓越",b75:"優良",b60:"大致符合",b40:"不穩定",b0:"明顯不足",
+  q_why:"您給這個分數的主要原因是？",
+  sugg_label:"建議開頭句",sugg_for:"「<b>{band}</b>」({range}) 建議開頭句",
+  sugg_wait:"請先設定上方分數，即會顯示對應的建議句。",sugg_rec_label:"建議方向",
+  leg_str:"優勢與待發展面向",
+  q_keep:"{AM} 做得好、希望持續保持的是什麼？",
+  q_change:"{AM} 可以如何調整，以更好地支援您？",
+  q_rec:"您對 {AM} 在 2027 年有什麼建議？",optional:"（選填）",
+  q_focus:"哪些方面加強支援，對您幫助最大？",focus_hint:"（選填，最多 5 項）",
+  focus_count:"已選 {n} / 5",others:"其他…",other_ph:"請說明其他面向",
+  q_talk:"是否願意與 Len 進行 15 分鐘的後續交流？",talk_no:"不用，謝謝",talk_yes:"願意，請與我聯繫",
+  consent:"我確認此回饋係基於本人的實際合作經驗，出於善意提供，並同意以保密方式用於該 AM 的評估與發展。",
+  submit:"送出回饋",submitting:"送出中…",clear:"清除作答",confirm_clear:"確定要清除此頁的所有作答嗎？",
+  done_eyebrow:"已收到",done_title:"謝謝您",done_text:"您對 <b>{am}</b> 的回饋已保密收到。",again:"回饋另一位 AM",
+  footer:"Business Partnering · Regional DTS · 如有疑問請洽 Len Lin。回覆將傳送至僅 Len Lin 可存取的私人頻道，並於 2027 年考核週期結束後刪除。開啟連結及送出時，系統僅記錄受邀者編號、AM 名稱與時間。",
+  e_am:"請選擇一位客戶經理。",e_freq:"請選擇您與此 AM 的合作頻率。",
+  e_score:"請使用滑桿設定整體評分。",
+  e_why:"請說明評分的主要原因（至少 {n} 個字）。",
+  e_why_starter:"請以您的實際案例完成建議句。",
+  e_why_long:"評分特別高或特別低時，請補充具體案例（至少 {n} 個字）。",
+  e_keep:"請填寫優勢與待發展面向（各至少 {n} 個字）。",
+  e_stock:"請修改建議句，加入您的實際經驗。",
+  e_other:"請說明「其他」面向，或取消勾選。",e_consent:"請勾選同意聲明。",
+  e_focus_max:"最多可選擇 5 項。",e_closed:"本次回饋已截止。",
+  e_notconn:"問卷尚未完成設定，請聯絡 Len Lin。",
+  e_send:"抱歉，回饋未能送出，請稍後再試。"
+}};
+
+/* Suggested text. Bands use the score floor: 90, 75, 60, 40, 0. */
+const WHY_ALL={
+en:{
+  90:["{am} went well beyond what we asked for, especially when ","{am} acted as a true partner to our team — for example, ","{am} anticipated our needs before we raised them, such as ","{am} delivered outstanding results on "],
+  75:["{am} was consistently reliable — for example, ","{am} kept us informed and raised risks early, such as ","{am} delivered what was promised, including ","{am} supported us well; one small improvement would be "],
+  60:["{am} met most of our needs, but ","Overall support was good, though we had gaps in ","The main requests were delivered, but timelines slipped on ","Communication was generally clear, except when "],
+  40:["Support from {am} was mixed this year: ","We often needed to chase for updates, for example ","Some commitments were not met, such as ","Priorities were not always explained when "],
+  0:["My score reflects significant delays and gaps, mainly ","Several requests went unanswered or were dropped, such as ","Our business was affected when ","We did not receive the support we needed on "]},
+"zh-Hant":{
+  90:["{am} 的表現遠超出我們的期待，特別是在","{am} 是我們團隊真正的夥伴，例如","{am} 常在我們提出前就預見需求，例如","{am} 在以下項目交出卓越成果："],
+  75:["{am} 一直很可靠，例如","{am} 主動回報進度並及早提出風險，例如","{am} 如期兌現承諾，包括","{am} 支援得很好，一個小建議是"],
+  60:["{am} 滿足了我們大部分的需求，但","整體支援不錯，但在以下方面仍有落差：","主要需求都有交付，但時程延誤在","溝通大致清楚，除了"],
+  40:["{am} 今年的支援表現不一：","我們常需要追問進度，例如","部分承諾未能兌現，例如","優先順序有時未說明清楚，例如"],
+  0:["我的評分反映了明顯的延誤與落差，主要是","多項需求未獲回應或被擱置，例如","我們的業務受到影響，當時","我們在以下方面沒有得到所需支援："]}
+};
+const SUGG_ALL={
+en:{
+  keep:["{am} understands our business needs and translates them clearly for the tech team.","{am} responds quickly and keeps us updated without us having to chase.","{am} raises risks and delays early, with options we can act on.","{am} explains priorities and trade-offs honestly, even when the answer is 'not now'.","{am} coordinates well across teams and vendors to get things done.","{am} brings useful ideas, not only what we requested.","{am} is approachable and easy to work with under pressure."],
+  change:["Share a short regular status update (e.g. weekly) on our open requests.","Set more realistic timelines and flag early when a date is at risk.","Spend more time understanding our processes before proposing a solution.","Explain clearly why a request is not prioritised and what the alternatives are.","Follow up after go-live to check the solution is actually working for us.","Close the loop on action items after meetings.","Escalate blockers sooner instead of waiting."],
+  rec:["Set up a regular check-in (e.g. monthly) with our function.","Build deeper knowledge of our area through store visits or shadowing.","Strengthen stakeholder communication and expectation management skills.","Take more ownership of end-to-end delivery, including adoption after launch.","Develop project management discipline (plans, risks, status reporting).","Be more proactive in proposing digital ideas for our pain points.","Ready for broader scope — could take on more strategic initiatives."]},
+"zh-Hant":{
+  keep:["{am} 了解我們的業務需求，並能清楚轉達給技術團隊。","{am} 回應迅速，不需我們追問就會主動更新進度。","{am} 會及早提出風險與延誤，並提供可行方案。","{am} 誠實說明優先順序與取捨，即使答案是「暫時不行」。","{am} 善於協調跨團隊與廠商，把事情推進完成。","{am} 會主動提出有用的想法，不只是照需求執行。","{am} 平易近人，在壓力下也很好合作。"],
+  change:["定期（例如每週）簡短更新我們待辦需求的進度。","設定更實際的時程，並在可能延誤時及早告知。","提出方案前，多花時間了解我們的作業流程。","清楚說明需求未被排入優先的原因及替代方案。","上線後追蹤確認系統是否真正解決我們的問題。","會議後確實追蹤並完成待辦事項。","遇到阻礙時更早升級處理，不要等待。"],
+  rec:["與我們部門建立定期（例如每月）的交流會議。","透過門市參訪或跟班，更深入了解我們的業務。","加強利害關係人溝通與期望管理能力。","對端到端交付負起更多責任，包含上線後的導入。","強化專案管理紀律（計畫、風險、進度回報）。","更主動針對我們的痛點提出數位化構想。","已具備承擔更大範疇的能力，可負責更多策略性專案。"]}
+};
+/* Focus areas: value is always English (consistent analysis); label follows language. */
+const FOCUS=[["Understanding our business","了解我們的業務"],["Responsiveness","回應速度"],["Status updates","進度更新"],["Realistic commitments","務實的承諾"],["Explaining priorities","說明優先順序"],["Solution quality","解決方案品質"],["Proactive ideas","主動提出想法"],["Stakeholder alignment","利害關係人協調"],["Post-launch support","上線後支援"]];
+const BAND_EN={90:"Exceptional",75:"Strong",60:"Meets most needs",40:"Inconsistent",0:"Significant gaps"};
+const RANGE={90:"90–100",75:"75–89",60:"60–74",40:"40–59",0:"0–39"};
+
+const L=I18N[LANG]?LANG:"en", T=I18N[L], WHY=WHY_ALL[L], SUGG=SUGG_ALL[L];
+const MIN=L==="en"?{s:20,l:60}:{s:10,l:30};
+const AMS=["Dennis","Steve","Emy"],INV_ITER=250000,IDLE_MIN=30,MAX_TRIES=5,MAX_FOCUS=5;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const enc=new TextEncoder(),dec=new TextDecoder();
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const t=(k,v={})=>T[k].replace(/\{(\w+)\}/g,(m,x)=>x in v?v[x]:m);
+let session=null,idleTimer=null,touched=false,lastBand=null;
+
+/* ---------- apply language to static text ---------- */
+document.documentElement.lang=L;document.title=T.title;
+$$('[data-t]').forEach(el=>{el.innerHTML=t(el.dataset.t).replace('{AM}','<span class="amName"></span>');});
+$('#focusOther').placeholder=T.other_ph;
+const setAmNames=()=>$$('.amName').forEach(n=>n.textContent=currentAm()||T.this_am);
+
+const INV_ID=(location.hash.match(/i=([A-Z0-9-]{3,20})/i)||[])[1]?.toUpperCase()||null;
+const triesKey='bp-am-tries-'+(INV_ID||'none'),doneKey='bp-am-done-'+(INV_ID||'none');
+const closed=()=>new Date()>new Date(CLOSES_AT);
+const WH_RE=/^https:\/\/(discord\.com|discordapp\.com)\/api\/webhooks\/\d+\/[\w-]+$/;
+
+/* ---------- Discord access log (metadata only) ---------- */
+function log(event,extra=''){
+  if(!WH_RE.test(LOG_WEBHOOK||''))return;
+  const fd=new FormData();
+  fd.append('payload_json',JSON.stringify({username:'AM Feedback Log',allowed_mentions:{parse:[]},
+    embeds:[{title:event,color:{'Link opened':0x7A8087,'Unlocked':0x1F5C4F,'Wrong passcode':0x9A5B13,'Locked out':0x9B2C2C,'Feedback submitted':0x1F5C4F,'Unknown link':0x9B2C2C}[event]||0x4A4F55,
+      fields:[{name:'Invitee',value:INV_ID||'(no ID in link)',inline:true},{name:'Time (HKT)',value:new Date().toLocaleString('en-GB',{timeZone:'Asia/Hong_Kong'}),inline:true},{name:'Lang',value:L,inline:true}]
+        .concat(extra?[{name:'Detail',value:String(extra).slice(0,200)}]:[]),
+      footer:{text:SURVEY_ID}}]}));
+  fetch(LOG_WEBHOOK,{method:'POST',body:fd,mode:'no-cors',keepalive:true}).catch(()=>{});
+}
+
+/* ---------- gate ---------- */
+const show=(el,type,m)=>{el.className='msg '+type;el.textContent=m;};
+const go=id=>{$$('.view').forEach(v=>v.classList.remove('on'));$('#'+id).classList.add('on');window.scrollTo({top:0});};
+(function init(){
+  if(!INV_ID||!INVITEES[INV_ID]){
+    log('Unknown link',INV_ID?'ID not in invitee list':'');
+    $('#gateIntro').textContent=T.gate_invalid;$('#code').disabled=$('#unlock').disabled=true;return;
+  }
+  log('Link opened');
+  if(closed()){$('#gateIntro').textContent=T.gate_closed;$('#code').disabled=$('#unlock').disabled=true;}
+  if(+localStorage.getItem(triesKey)>=MAX_TRIES){show($('#gateMsg'),'err',T.err_tries);$('#code').disabled=$('#unlock').disabled=true;}
+})();
+
+async function decryptInvitee(code){
+  const e=INVITEES[INV_ID];
+  const base=await crypto.subtle.importKey('raw',enc.encode(code),'PBKDF2',false,['deriveKey']);
+  const k=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:unb64(e.s),iterations:INV_ITER},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  return JSON.parse(dec.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(e.iv)},k,unb64(e.ct))));
+}
+$('#code').addEventListener('keydown',e=>e.key==='Enter'&&verify());
+$('#unlock').addEventListener('click',verify);
+async function verify(){
+  const gm=$('#gateMsg'),code=$('#code').value.trim().toUpperCase().replace(/\s/g,'');
+  if(!/^[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(code))return show(gm,'err',T.err_format);
+  $('#unlock').disabled=true;$('#unlock').textContent=T.checking;
+  try{
+    const d=await decryptInvitee(code);
+    if(d.id!==INV_ID)throw 0;
+    localStorage.removeItem(triesKey);
+    session={id:d.id,name:d.name,brand:d.brand||d.market||'',fn:d.fn,allowed:d.ams.filter(a=>AMS.includes(a)),submitted:JSON.parse(localStorage.getItem(doneKey)||'[]')};
+    $('#code').value='';gm.className='msg';log('Unlocked');
+    buildForm();go('formView');resetIdle();
+  }catch{
+    const n=+localStorage.getItem(triesKey)+1;localStorage.setItem(triesKey,n);
+    if(n>=MAX_TRIES){log('Locked out',`${n} wrong attempts`);show(gm,'err',T.err_tries);$('#code').disabled=true;return;}
+    log('Wrong passcode',`Attempt ${n} of ${MAX_TRIES}`);
+    show(gm,'err',t('err_wrong',{n:MAX_TRIES-n}));
+  }finally{if(!$('#code').disabled)$('#unlock').disabled=false;$('#unlock').textContent=T.continue;}
+}
+function resetIdle(){clearTimeout(idleTimer);idleTimer=setTimeout(()=>signOut(t('idle_out',{m:IDLE_MIN})),IDLE_MIN*60000);}
+['click','keydown','input'].forEach(e=>document.addEventListener(e,()=>session&&resetIdle()));
+function signOut(note){session=null;clearTimeout(idleTimer);clearForm();go('gateView');if(note)show($('#gateMsg'),'ok',note);}
+$('#signOut').addEventListener('click',()=>signOut(T.exited));
+
+/* ---------- suggestions ---------- */
+const currentAm=()=>($('input[name=am]:checked')||{}).value||'';
+const fill=s=>s.replaceAll('{am}',currentAm()||'AM');
+const bandOf=v=>[90,75,60,40,0].find(b=>v>=b);
+const bandMin=()=>bandOf(+$('#score').value);
+const setFor=n=>n==='why'?(touched?WHY[bandMin()]:[]):SUGG[n];
+const chipText=s=>{s=fill(s).replace(/[—,:：，、]\s*$/,'').trim();return s.length>60?s.slice(0,60)+'…':s;};
+
+function buildForm(){
+  $('#whoText').textContent=t('signed_in',{name:session.name});
+  $('#amList').innerHTML=session.allowed.map(a=>{const d=session.submitted.includes(a);
+    return `<label><input type="radio" name="am" value="${esc(a)}" ${d?'disabled':''}><span>${esc(a)}<small>${T.am_role}</small>${d?`<em>${T.submitted_tag}</em>`:''}</span></label>`;}).join('');
+  $$('input[name=am]').forEach(r=>r.addEventListener('change',()=>{setAmNames();renderSugg();}));
+  const first=$('input[name=am]:not(:disabled)');if(first)first.checked=true;
+  $('#focus').innerHTML=FOCUS.map(([en,zh])=>`<label><input type="checkbox" value="${en}"><span>${L==='en'?en:zh}</span></label>`).join('')
+    +`<label><input type="checkbox" value="Others" id="focusOtherCb"><span>${T.others}</span></label>`;
+  $('#otherWrap').style.display='none';setAmNames();updateFocusCount();renderSugg();
+}
+function renderSugg(){
+  $$('.sugg').forEach(box=>{
+    if(box.dataset.set==='why'&&!touched){box.innerHTML=`<span class="wait">${T.sugg_wait}</span>`;return;}
+    box.innerHTML=setFor(box.dataset.set).map((s,i)=>`<button type="button" data-i="${i}">${esc(chipText(s))}</button>`).join('');
+  });
+  $('#whyLabel').innerHTML=touched?t('sugg_for',{band:T['b'+bandMin()],range:RANGE[bandMin()]}):T.sugg_label;
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.sugg button');if(!b)return;
+  const box=b.parentElement,ta=$('#'+box.dataset.target),s=fill(setFor(box.dataset.set)[b.dataset.i]),w=box.dataset.set==='why';
+  ta.value=(ta.value.trim()?ta.value.replace(/\s*$/,'')+(w?(L==='en'?' ':''):'\n• '):(w?'':'• '))+s;
+  b.classList.add('used');ta.dispatchEvent(new Event('input'));ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length);
+});
+
+/* ---------- score: starters follow the score band ---------- */
+$('#score').addEventListener('input',e=>{
+  touched=true;const v=+e.target.value,band=bandOf(v);
+  $('#scoreVal').innerHTML=`${v}<small> / 100</small>`;$('#scoreVal').style.color='var(--accent)';
+  $('#band').textContent=T['b'+band];
+  $$('#anchors div').forEach(d=>d.classList.toggle('on',+d.dataset.min===band));
+  if(band!==lastBand){            // compare with the band shown BEFORE this move
+    lastBand=band;renderSugg();
+    const box=$('.sugg[data-set="why"]');box.classList.remove('flash');void box.offsetWidth;box.classList.add('flash');
+  }
+});
+
+$$('textarea[maxlength]').forEach(x=>{const c=document.querySelector(`.count[data-for="${x.id}"]`);x.addEventListener('input',()=>c&&(c.textContent=`${x.value.length} / ${x.maxLength}`));});
+
+/* ---------- focus areas: up to 5 + Others ---------- */
+function updateFocusCount(){$('#focusCount').textContent=t('focus_count',{n:$$('#focus input:checked').length});}
+$('#focus').addEventListener('change',e=>{
+  if($$('#focus input:checked').length>MAX_FOCUS){e.target.checked=false;show($('#msg'),'err',T.e_focus_max);}
+  const on=$('#focusOtherCb').checked;$('#otherWrap').style.display=on?'block':'none';
+  if(on&&e.target.id==='focusOtherCb')$('#focusOther').focus();
+  if(!on)$('#focusOther').value='';
+  updateFocusCount();
+});
+
+/* ---------- validate & submit ---------- */
+function validate(){
+  if(!currentAm())return T.e_am;
+  if(!$('#freq').value)return T.e_freq;
+  if(!touched)return T.e_score;
+  const why=$('#why').value.trim();
+  if(why.length<MIN.s)return t('e_why',{n:MIN.s});
+  if(WHY[bandMin()].map(fill).some(s=>why===s.trim()||why===s.replace(/[—,:：，、]\s*$/,'').trim()))return T.e_why_starter;
+  const v=+$('#score').value;
+  if((v<40||v>=90)&&why.length<MIN.l)return t('e_why_long',{n:MIN.l});
+  if($('#keep').value.trim().length<MIN.s||$('#change').value.trim().length<MIN.s)return t('e_keep',{n:MIN.s});
+  const stock=[...SUGG.keep,...SUGG.change].map(fill);
+  if([$('#keep'),$('#change')].every(x=>x.value.split('\n').map(l=>l.replace(/^•\s*/,'').trim()).filter(Boolean).every(l=>stock.includes(l))))return T.e_stock;
+  if($('#focusOtherCb').checked&&$('#focusOther').value.trim().length<2)return T.e_other;
+  if(!$('#consent').checked)return T.e_consent;
+  return null;
+}
+$('#fb').addEventListener('submit',async e=>{
+  e.preventDefault();const m=$('#msg');
+  if(!session)return signOut();
+  if(closed())return show(m,'err',T.e_closed);
+  const err=validate();if(err)return show(m,'err',err);
+  const score=+$('#score').value;
+  const payload={survey_id:SURVEY_ID,lang:L,invitee_id:session.id,submitted_at:new Date().toISOString(),
+    account_manager:currentAm(),respondent:{brand:session.brand,function:session.fn,frequency:$('#freq').value},
+    overall:{score,out_of:100,band:BAND_EN[bandOf(score)],reason:$('#why').value.trim()},
+    feedback:{keep_doing:$('#keep').value.trim(),do_differently:$('#change').value.trim(),recommendations_2027:$('#rec').value.trim(),
+      focus_areas:$$('#focus input:checked').map(x=>x.value),focus_other:$('#focusOtherCb').checked?$('#focusOther').value.trim():''},
+    follow_up:{requested:$('#talk').value==='Yes',contact:$('#talk').value==='Yes'?session.name:''},consent:true};
+  if(!WH_RE.test(RESULT_WEBHOOK||''))return show(m,'err',T.e_notconn);
+  const b=$('#submitBtn');b.disabled=true;b.textContent=T.submitting;
+  try{
+    await sendResult(payload);
+    session.submitted.push(payload.account_manager);localStorage.setItem(doneKey,JSON.stringify(session.submitted));
+    log('Feedback submitted',`AM: ${payload.account_manager}`);
+    $('#doneText').innerHTML=t('done_text',{am:esc(payload.account_manager)});
+    $('#againWrap').style.display=session.allowed.some(a=>!session.submitted.includes(a))?'block':'none';
+    go('doneView');
+  }catch{show(m,'err',T.e_send);}
+  finally{b.disabled=false;b.textContent=T.submit;}
+});
+
+/* ---------- results → Discord: summary card + full JSON file ---------- */
+async function sendResult(p){
+  const fname=`${p.survey_id}_${p.account_manager}_${p.invitee_id}_${p.submitted_at.replace(/[:.]/g,'-')}.json`;
+  const fd=new FormData();
+  fd.append('payload_json',JSON.stringify({username:'AM Feedback Results',allowed_mentions:{parse:[]},
+    embeds:[{title:`New response · ${p.account_manager}`,color:p.overall.score>=75?0x1F5C4F:p.overall.score>=60?0x4A4F55:p.overall.score>=40?0x9A5B13:0x9B2C2C,
+      fields:[{name:'Score',value:`${p.overall.score} / 100 (${p.overall.band})`,inline:true},
+              {name:'Brand',value:p.respondent.brand||'-',inline:true},
+              {name:'Function',value:p.respondent.function||'-',inline:true},
+              {name:'Follow-up',value:p.follow_up.requested?'Requested':'No',inline:true},
+              {name:'Lang',value:p.lang,inline:true}],
+      footer:{text:`${p.survey_id} · full response in attached JSON`},timestamp:p.submitted_at}],
+    attachments:[{id:0,filename:fname}]}));
+  fd.append('files[0]',new Blob([JSON.stringify(p,null,2)],{type:'application/json'}),fname);
+  await fetch(RESULT_WEBHOOK,{method:'POST',body:fd,mode:'no-cors'});   // opaque response: only network failures are detectable
+}
+
+function clearForm(){
+  $('#fb').reset();touched=false;lastBand=null;
+  $('#scoreVal').innerHTML='–<small> / 100</small>';$('#scoreVal').style.color='';$('#band').textContent=T.move_slider;
+  $$('#anchors div').forEach(d=>d.classList.remove('on'));
+  $$('.count[data-for]').forEach(c=>c.textContent='0 / '+c.textContent.split('/ ')[1]);
+  $('#otherWrap').style.display='none';$('#msg').className='msg';
+  if(session){updateFocusCount();setAmNames();renderSugg();}
+}
+$('#clearBtn').addEventListener('click',()=>{if(confirm(T.confirm_clear))clearForm();});
+$('#again').addEventListener('click',()=>{clearForm();buildForm();go('formView');});
+window.addEventListener('beforeunload',e=>{if(session&&$('#keep').value){e.preventDefault();e.returnValue='';}});
+</script>
+</body>
+</html>
